@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T17:06:53.114966",
-  "total": 10226,
-  "new_today": 27,
+  "updated_at": "2026-12-01T23:18:34.537863",
+  "total": 10227,
+  "new_today": 1,
   "items": [
     {
       "소스": "교육부_공지사항",
@@ -81810,6 +81810,14 @@
       "마감일": "",
       "상세링크": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128216",
       "수집일시": "2026-12-01 17:06"
+    },
+    {
+      "소스": "K-Startup",
+      "사업명": "[행사] 취·창업 통합 네트워킹 행사 「2026 나루 Chat」",
+      "주관부처": "마포청년창업취업지원센터 나루",
+      "마감일": "2026-12-08",
+      "상세링크": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179924",
+      "수집일시": "2026-12-01 23:18"
     }
   ]
 }
