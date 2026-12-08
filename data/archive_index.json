@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-07T16:28:40.196980",
+  "updated_at": "2026-12-08T11:43:10.753600",
   "archives": [
+    {
+      "date": "2026-12-08",
+      "total": 2214,
+      "sources": {
+        "기업마당": 1136,
+        "K-Startup": 1000,
+        "교육부_사업공고": 48,
+        "교육부_공지사항": 30
+      },
+      "file": "archive/2026-12-08.json"
+    },
     {
       "date": "2026-12-07",
       "total": 2211,
@@ -1474,5 +1485,5 @@
       "file": "archive/2026-05-15.json"
     }
   ],
-  "cumulative_total": 10317
+  "cumulative_total": 10347
 }
