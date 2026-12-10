@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T15:07:40.369332",
-  "total": 10394,
-  "new_today": 28,
+  "updated_at": "2026-12-10T20:23:20.462755",
+  "total": 10395,
+  "new_today": 1,
   "items": [
     {
       "소스": "교육부_공지사항",
@@ -83154,6 +83154,14 @@
       "마감일": "2027-02-26",
       "상세링크": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128332",
       "수집일시": "2026-12-10 15:07"
+    },
+    {
+      "소스": "K-Startup",
+      "사업명": "2027년 안양산업진흥원 제1차 신규 입주기업 모집 공고",
+      "주관부처": "안양산업진흥원",
+      "마감일": "2027-01-06",
+      "상세링크": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179980",
+      "수집일시": "2026-12-10 20:23"
     }
   ]
 }
