@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T16:09:15.123522",
-  "total": 10415,
-  "new_today": 20,
+  "updated_at": "2026-12-11T21:33:45.418079",
+  "total": 10420,
+  "new_today": 5,
   "items": [
     {
       "소스": "교육부_공지사항",
@@ -83322,6 +83322,46 @@
       "마감일": "",
       "상세링크": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128351",
       "수집일시": "2026-12-11 16:09"
+    },
+    {
+      "소스": "K-Startup",
+      "사업명": "2026년 스타트업 전문 분야 컨설팅 WEEK 참여자 모집",
+      "주관부처": "광진경제허브센터",
+      "마감일": "2026-12-16",
+      "상세링크": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179986",
+      "수집일시": "2026-12-11 21:33"
+    },
+    {
+      "소스": "K-Startup",
+      "사업명": "한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 20일까지)",
+      "주관부처": "한국항공대학교 창업보육센터",
+      "마감일": "2026-12-20",
+      "상세링크": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179983",
+      "수집일시": "2026-12-11 21:33"
+    },
+    {
+      "소스": "K-Startup",
+      "사업명": "[KEA] 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집",
+      "주관부처": "한국전자정보통신산업진흥회",
+      "마감일": "2026-12-30",
+      "상세링크": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179984",
+      "수집일시": "2026-12-11 21:33"
+    },
+    {
+      "소스": "K-Startup",
+      "사업명": "국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)",
+      "주관부처": "국민대학교 글로벌창업벤처대학원",
+      "마감일": "2027-01-05",
+      "상세링크": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985",
+      "수집일시": "2026-12-11 21:33"
+    },
+    {
+      "소스": "K-Startup",
+      "사업명": "2026 디캠프 배치 10기 모집 공고",
+      "주관부처": "재단법인 은행권청년창업재단",
+      "마감일": "2027-01-05",
+      "상세링크": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179979",
+      "수집일시": "2026-12-11 21:33"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11T16:09:15.766712",
+  "updated_at": "2026-12-11T21:33:46.366399",
   "archives": [
     {
       "date": "2026-12-11",
-      "total": 2144,
+      "total": 2149,
       "sources": {
         "기업마당": 1067,
         "K-Startup": 1000,
@@ -1518,5 +1518,5 @@
       "file": "archive/2026-05-15.json"
     }
   ],
-  "cumulative_total": 10415
+  "cumulative_total": 10420
 }
