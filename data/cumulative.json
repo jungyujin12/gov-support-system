@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14T15:22:29.828139",
-  "total": 10443,
-  "new_today": 23,
+  "updated_at": "2026-12-14T21:48:36.133936",
+  "total": 10444,
+  "new_today": 1,
   "items": [
     {
       "소스": "교육부_공지사항",
@@ -83546,6 +83546,14 @@
       "마감일": "",
       "상세링크": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128371",
       "수집일시": "2026-12-14 15:22"
+    },
+    {
+      "소스": "K-Startup",
+      "사업명": "2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 공고",
+      "주관부처": "중소벤처기업부",
+      "마감일": "2027-01-07",
+      "상세링크": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999",
+      "수집일시": "2026-12-14 21:48"
     }
   ]
 }
