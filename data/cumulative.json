@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T12:02:03.438269",
-  "total": 10647,
-  "new_today": 0,
+  "updated_at": "2026-12-25T07:31:29.359719",
+  "total": 10649,
+  "new_today": 2,
   "items": [
     {
       "소스": "교육부_공지사항",
@@ -85178,6 +85178,22 @@
       "마감일": "",
       "상세링크": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128529",
       "수집일시": "2026-12-24 07:09"
+    },
+    {
+      "소스": "K-Startup",
+      "사업명": "「제1회 한-요르단 기술융합포럼(UJTCF 2027)」한국 스타트업 참가 공모",
+      "주관부처": "한국생산성본부",
+      "마감일": "2026-12-30",
+      "상세링크": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180027",
+      "수집일시": "2026-12-25 07:31"
+    },
+    {
+      "소스": "K-Startup",
+      "사업명": "2027년 「모두의 창업 프로젝트」 멘토기관 모집 수정공고",
+      "주관부처": "중소벤처기업부",
+      "마감일": "2027-01-14",
+      "상세링크": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180030",
+      "수집일시": "2026-12-25 07:31"
     }
   ]
 }
